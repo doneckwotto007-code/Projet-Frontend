@@ -1,0 +1,22 @@
+.liste {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pastille {
+  padding: 6px 14px;
+  font-size: 12px;
+  color: #1f2937;
+  background: #f3f4f6;
+  border-radius: 999px;
+}
+
+.contour {
+  color: var(--bleu);
+  background: #fff;
+  border: 1px solid var(--bleu);
+}

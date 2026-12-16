@@ -1,0 +1,101 @@
+.carte {
+  padding: 40px 45px;
+  background: #fff;
+  border-radius: 16px;
+}
+
+.entete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.titre {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #0b1f3a;
+}
+
+.nombre {
+  font-size: 13px;
+  color: var(--texte-doux);
+}
+
+.note {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 10px;
+  font-size: 14px;
+  font-weight: 700;
+  background: #fef3c7;
+  border-radius: 6px;
+}
+
+.pleine,
+.etoileOr {
+  color: #fbbf24;
+}
+
+.vide {
+  color: #d1d5db;
+}
+
+.liste {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  max-height: 520px;
+  margin: 24px 0 0;
+  padding: 0 12px 0 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.ligne {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 14px;
+}
+
+.photo {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.nom {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.poste {
+  font-weight: 400;
+  color: #374151;
+}
+
+.etoiles {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin: 6px 0;
+}
+
+.date {
+  margin-left: 10px;
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+.texte {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--texte-doux);
+}

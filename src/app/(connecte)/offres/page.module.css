@@ -1,0 +1,99 @@
+.section {
+  max-width: 1172px;
+  margin: 0 auto;
+  padding: 80px 16px 96px;
+}
+
+.titre {
+  max-width: 700px;
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--texte);
+}
+
+.recherche {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 453px;
+  margin-top: 64px;
+  padding: 0 16px;
+  color: var(--texte-doux);
+  background: #fff;
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+}
+
+.champ {
+  flex: 1;
+  min-height: 48px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--texte);
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+.filtres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 32px;
+}
+
+.filtre {
+  padding: 8px 14px;
+  font: inherit;
+  font-size: 12px;
+  color: var(--texte);
+  background: none;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.filtreActif {
+  font-weight: 700;
+  background: #e5e7eb;
+}
+
+.liste {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 32px;
+}
+
+.action {
+  width: 180px;
+}
+
+.fondue {
+  -webkit-mask-image: linear-gradient(to bottom, #000 30%, transparent 95%);
+  mask-image: linear-gradient(to bottom, #000 30%, transparent 95%);
+}
+
+.vide {
+  padding: 40px 0;
+  text-align: center;
+  color: var(--texte-doux);
+}
+
+.voirPlus {
+  position: relative;
+  display: block;
+  margin: -32px auto 0;
+  padding: 8px;
+  font: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--texte);
+  text-decoration: underline;
+  background: none;
+  border: none;
+  cursor: pointer;
+}

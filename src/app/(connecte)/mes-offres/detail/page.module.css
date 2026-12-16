@@ -1,0 +1,299 @@
+.page {
+  max-width: 1322px;
+  margin: 0 auto;
+  padding: 48px 16px 96px;
+}
+
+.etroit {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.barreHaute {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.recherche {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 453px;
+  padding: 0 16px;
+  color: var(--texte-doux);
+  background: #fff;
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+}
+
+.champ {
+  flex: 1;
+  min-height: 48px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--texte);
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+.offre,
+.tache {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  border-radius: 12px;
+}
+
+.offre {
+  padding: 40px;
+  background: #fff;
+}
+
+.tache {
+  padding: 30px;
+  background: #f8fbff;
+  border: 1px solid var(--bleu);
+}
+
+.vignette {
+  width: 98px;
+  height: 87px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.offreCorps {
+  min-width: 0;
+}
+
+.titreOffre,
+.titreTache {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.texte {
+  margin: 0 0 16px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--texte-doux);
+}
+
+.infos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.libelle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 15px;
+  color: var(--texte-doux);
+}
+
+.valeur {
+  margin: 4px 0 0 26px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.vert .libelle {
+  color: var(--vert);
+}
+
+.offreCote,
+.tacheCote {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.budgetGrand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.budget {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.menu {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  font-size: 12px;
+  line-height: 1;
+  color: var(--texte);
+  background: none;
+  border: 1.5px solid var(--texte);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.onglets {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 72px 0 32px;
+}
+
+.onglet {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 24px 10px;
+  font: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  color: #c4c9d0;
+  background: none;
+  border: none;
+  border-bottom: 3px solid #e5e7eb;
+  cursor: pointer;
+}
+
+.ongletActif {
+  color: var(--bleu);
+  border-bottom-color: var(--bleu);
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  margin-top: 32px;
+}
+
+.postulant {
+  display: flex;
+  gap: 24px;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+}
+
+.photo {
+  flex-shrink: 0;
+  width: 98px;
+  height: 87px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.postulantCorps {
+  flex: 1;
+  min-width: 0;
+}
+
+.postulantEntete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.nom {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.score {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.scoreCentre {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  font-size: 10px;
+  font-weight: 700;
+  background: #fff;
+  border-radius: 50%;
+}
+
+.metier {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0 8px;
+  font-size: 15px;
+}
+
+.note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 16px;
+  font-size: 14px;
+  color: var(--texte-doux);
+}
+
+.etoile {
+  color: #fbbf24;
+}
+
+.noteValeur {
+  padding: 2px 10px;
+  font-weight: 700;
+  color: var(--texte);
+  background: #fef3c7;
+  border-radius: 6px;
+}
+
+.postulantCorps .voirPlus {
+  display: block;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.vide {
+  padding: 40px 0;
+  text-align: center;
+  color: var(--texte-doux);
+}
+
+@media (min-width: 768px) {
+  .offre {
+    grid-template-columns: 98px 1fr 380px;
+  }
+
+  .tache {
+    grid-template-columns: 98px 1fr 260px;
+  }
+
+  .grille {
+    grid-template-columns: 1fr 1fr;
+  }
+}

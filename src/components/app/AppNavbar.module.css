@@ -1,0 +1,79 @@
+.barre {
+  background: #fff;
+}
+
+.interieur {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1322px;
+  height: 72px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.gauche {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--bleu);
+  text-decoration: none;
+}
+
+.liens {
+  display: none;
+  align-items: center;
+  gap: 36px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lien {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--texte);
+  text-decoration: none;
+}
+
+.lien:hover {
+  color: var(--bleu);
+}
+
+.actif {
+  color: var(--bleu);
+}
+
+.droite {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.iconeBouton {
+  display: flex;
+  padding: 0;
+  color: var(--texte);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  background: #c4c4c4;
+  border-radius: 50%;
+}
+
+@media (min-width: 768px) {
+  .liens {
+    display: flex;
+  }
+}

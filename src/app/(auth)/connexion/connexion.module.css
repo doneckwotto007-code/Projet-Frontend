@@ -1,0 +1,23 @@
+/* Écran de connexion : image à gauche, carte centrée verticalement à droite */
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 540px) minmax(0, 577px);
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  margin-top: 24px;
+}
+
+.illustration {
+  display: block;
+  width: 100%;
+  max-width: 540px;
+  height: auto;
+  background: #c8c8c8; /* gris de la maquette, visible si l'image manque */
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}

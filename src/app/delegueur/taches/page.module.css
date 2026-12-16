@@ -1,0 +1,40 @@
+.visuel {
+  position: relative;
+  min-height: 320px;
+  background: linear-gradient(180deg, #45b6ff, #0391e3);
+}
+
+.photo {
+  object-fit: contain;
+  object-position: bottom;
+}
+
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px;
+}
+
+.zoneTexte {
+  resize: none;
+}
+
+.bouton {
+  width: 100%;
+  margin-top: 24px;
+}
+
+@media (min-width: 768px) {
+  .visuel {
+    min-height: 720px;
+  }
+
+  .formulaire {
+    padding: 64px;
+  }
+
+  .bouton {
+    width: 256px;
+  }
+}

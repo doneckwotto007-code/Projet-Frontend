@@ -1,0 +1,138 @@
+.visuel {
+  position: relative;
+  min-height: 320px;
+  background: linear-gradient(180deg, #45b6ff, #0391e3);
+}
+
+.photo {
+  object-fit: contain;
+  object-position: bottom;
+}
+
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px;
+}
+
+.zoneCompetences {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-height: 50px;
+  padding: 8px 12px;
+  border: 1px solid var(--bleu);
+  border-radius: 8px;
+}
+
+.choisie {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  font-size: 14px;
+  color: #374151;
+  background: #f3f4f6;
+  border-radius: 6px;
+}
+
+.retirerChoisie {
+  padding: 0;
+  font-size: 16px;
+  color: var(--texte-doux);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.retirerChoisie:hover {
+  color: var(--rouge);
+}
+
+.saisie {
+  flex: 1;
+  min-width: 80px;
+  font: inherit;
+  font-size: 14px;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.pastille {
+  padding: 6px 16px;
+  font: inherit;
+  font-size: 12px;
+  color: #374151;
+  background: #f3f4f6;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.pastille:hover {
+  background: #e5e7eb;
+}
+
+.pastilleChoisie {
+  color: #fff;
+  background: var(--bleu);
+}
+
+.pastilleChoisie:hover {
+  background: var(--bleu-fonce);
+}
+
+.titreBudget {
+  margin: 0 0 8px;
+  font-weight: 700;
+  color: var(--texte);
+}
+
+.budget {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.plage {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--bordure);
+}
+
+.plageLabel {
+  font-size: 18px;
+  color: #9ca3af;
+}
+
+.plageValeur {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--texte);
+}
+
+.navigation {
+  padding-top: 8px;
+}
+
+@media (min-width: 768px) {
+  .visuel {
+    min-height: 730px;
+  }
+
+  .formulaire {
+    padding: 56px;
+  }
+}

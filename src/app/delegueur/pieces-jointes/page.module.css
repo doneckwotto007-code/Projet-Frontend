@@ -1,0 +1,171 @@
+.zone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 420px;
+  padding: 32px;
+  text-align: center;
+  background: #fffefb;
+  border: 2px dashed var(--bordure);
+}
+
+.zoneSurvol {
+  background: var(--bleu-clair);
+  border-color: var(--bleu);
+}
+
+.zoneTitre {
+  max-width: 320px;
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--texte);
+}
+
+.formats {
+  margin: 12px 0 0;
+  color: #374151;
+}
+
+.separateur {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  max-width: 384px;
+  margin: 32px 0;
+  font-weight: 600;
+}
+
+.trait {
+  flex: 1;
+  height: 1px;
+  background: var(--bordure);
+}
+
+.btnAjouter {
+  width: 100%;
+  max-width: 384px;
+}
+
+.entree {
+  display: none;
+}
+
+.colonneListe {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.defilement {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 16px;
+  max-height: 380px;
+  padding-right: 8px;
+  overflow-y: auto;
+}
+
+.vide {
+  padding: 40px 0;
+  text-align: center;
+  color: #9ca3af;
+}
+
+.piece {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: #f9fafb;
+  border-radius: 12px;
+}
+
+.apercu {
+  flex-shrink: 0;
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.icone {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  font-size: 24px;
+  background: #e5e7eb;
+  border-radius: 8px;
+}
+
+.infos {
+  flex: 1;
+  min-width: 0;
+}
+
+.nom {
+  margin: 0;
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.taille {
+  margin: 0;
+  font-size: 14px;
+  color: var(--texte-doux);
+}
+
+.barre {
+  height: 6px;
+  margin-top: 8px;
+  background: #e5e7eb;
+  border-radius: 999px;
+}
+
+.barreRemplie {
+  width: 100%;
+  height: 100%;
+  background: var(--bleu);
+  border-radius: 999px;
+}
+
+.retirer {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 24px;
+  height: 24px;
+  font-size: 12px;
+  color: var(--rouge);
+  background: transparent;
+  border: 1px solid var(--rouge);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.retirer:hover {
+  background: #fef2f2;
+}
+
+.navigation {
+  margin-top: 32px;
+}
+
+@media (min-width: 768px) {
+  .zone {
+    min-height: 560px;
+  }
+
+  .colonneListe {
+    padding: 48px;
+  }
+}

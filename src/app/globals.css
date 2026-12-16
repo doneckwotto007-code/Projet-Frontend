@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+}
+:root {
+  --bleu: #0b8be9;
+  --bleu-fonce: #0976c8;
+  --bleu-clair: #eff6ff;
+  --texte: #111827;
+  --texte-doux: #6b7280;
+  --bordure: #d1d5db;
+  --fond-page: #fafafa;
+  --rouge: #ef4444;
+  --vert: #16a34a;
+}
+
+body {
+  margin: 0;
+  color: var(--texte);
+  background: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+

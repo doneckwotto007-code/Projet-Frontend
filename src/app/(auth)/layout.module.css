@@ -1,0 +1,5 @@
+/* Fond de toutes les pages d'authentification */
+.main {
+  min-height: 100vh;
+  background: #fafafa;
+}

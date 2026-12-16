@@ -1,0 +1,22 @@
+/* Écran d'inscription : titre + fusée à gauche, carte à droite alignée en haut */
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 540px) minmax(0, 577px);
+  justify-content: space-between;
+  align-items: start;
+  gap: 40px;
+}
+
+.illustration {
+  display: block;
+  width: 100%;
+  max-width: 540px;
+  height: auto;
+  margin-top: 24px;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}

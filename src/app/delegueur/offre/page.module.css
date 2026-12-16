@@ -1,0 +1,89 @@
+.fond {
+  background: #fff;
+}
+
+.section {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 64px 16px;
+}
+
+.entete {
+  text-align: center;
+}
+
+.titre {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--texte);
+}
+
+.sousTitre {
+  max-width: 576px;
+  margin: 16px auto 0;
+  font-size: 18px;
+  color: var(--texte-doux);
+}
+
+.grille {
+  display: grid;
+  gap: 40px;
+  align-items: center;
+  margin-top: 48px;
+}
+
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.titreBudget {
+  margin: 0 0 8px;
+  font-weight: 700;
+  color: var(--texte);
+}
+
+.budget {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.champsBudget {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.erreur {
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: var(--rouge);
+}
+
+.action {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.illustration {
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: 64px 32px;
+  }
+
+  .titre {
+    font-size: 36px;
+  }
+
+  .grille {
+    grid-template-columns: 1fr 1fr;
+  }
+}

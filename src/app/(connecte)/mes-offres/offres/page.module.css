@@ -1,0 +1,135 @@
+/* page.module.css */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 16px 64px;
+}
+
+.titre {
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  margin: 0;
+}
+
+/* Recherche */
+.recherche {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  height: 52px;
+  background: #fff;
+  border: 1px solid #d9dce3;
+  border-radius: 12px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.recherche:focus-within {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+.champ {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font: inherit;
+}
+
+/* Filtres */
+.filtres {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: none;
+}
+
+.filtres::-webkit-scrollbar {
+  display: none;
+}
+
+.filtre {
+  flex-shrink: 0;
+  padding: 8px 16px;
+  border: 1px solid #d9dce3;
+  border-radius: 999px;
+  background: #fff;
+  color: #374151;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.filtre:hover {
+  border-color: #4f46e5;
+}
+
+.filtreActif {
+  background: #4f46e5;
+  border-color: #4f46e5;
+  color: #fff;
+}
+
+/* Liste */
+.liste {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Dernière carte estompée avant "Voir plus" */
+.fondue {
+  position: relative;
+  max-height: 220px;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, #000 40%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 40%, transparent 100%);
+  pointer-events: none;
+}
+
+/* Boutons dans la carte (s'ajoutent à ui.btnContour / ui.btnPrimaire) */
+.action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+}
+
+.vide {
+  text-align: center;
+  color: #6b7280;
+  padding: 32px 0;
+  margin: 0;
+}
+
+.voirPlus {
+  align-self: center;
+  background: none;
+  border: none;
+  color: #4f46e5;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.voirPlus:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding: 24px 12px 48px;
+  }
+}

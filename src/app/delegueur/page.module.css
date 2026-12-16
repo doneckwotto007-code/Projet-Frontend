@@ -1,0 +1,46 @@
+.fond {
+  background: #fff;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 80px 16px 64px;
+  text-align: center;
+}
+
+.titre {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--texte);
+}
+
+.sousTitre {
+  max-width: 576px;
+  margin: 16px 0 0;
+  font-size: 18px;
+  color: var(--texte-doux);
+}
+
+.bouton {
+  width: 100%;
+  max-width: 448px;
+  margin-top: 40px;
+}
+
+.illustration {
+  width: 100%;
+  max-width: 672px;
+  height: auto;
+  margin-top: 48px;
+}
+
+@media (min-width: 768px) {
+  .titre {
+    font-size: 36px;
+  }
+}

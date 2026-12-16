@@ -1,0 +1,403 @@
+
+.page {
+  min-height: 100vh;
+  background: #fafafa;
+  padding: 48px 20px 100px;
+  color: #202020;
+}
+
+.conteneur {
+  max-width: 758px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Présentation de l'offre */
+
+.offre {
+  position: relative;
+  display: grid;
+  grid-template-columns: 62px 1fr 225px;
+  gap: 13px;
+  background: #fff;
+  border-radius: 13px;
+  padding: 29px 25px;
+  min-height: 235px;
+}
+
+.offreImage {
+  width: 62px;
+  height: 54px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #5d075e, #f000c1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.offreDescription h1 {
+  font-size: 14px;
+  margin: 0 0 8px;
+  font-weight: 750;
+}
+
+.offreDescription > p {
+  font-size: 11px;
+  line-height: 1.55;
+  color: #818181;
+  margin: 0;
+}
+
+.competences {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 13px;
+}
+
+.competences span {
+  background: #f3f3f3;
+  border-radius: 20px;
+  padding: 5px 10px;
+  font-size: 9px;
+}
+
+.offreInformations {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.offreInformations h2 {
+  font-size: 18px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.offreInformations > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.offreInformations > div > span {
+  color: #55556d;
+}
+
+.offreInformations p,
+.informationsMobiles p {
+  margin: 0;
+  font-size: 11px;
+  color: #888;
+}
+
+.offreInformations strong,
+.informationsMobiles strong {
+  display: block;
+  margin-top: 4px;
+  color: #292929;
+}
+
+.informationsMobiles {
+  display: none;
+}
+
+.options {
+  position: absolute;
+  right: 17px;
+  top: 27px;
+  width: 21px;
+  height: 21px;
+  border: 1px solid #34344b;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+/* Onglets */
+
+.onglets {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  margin: 48px 0 18px;
+}
+
+.onglet,
+.ongletActif {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: #c4c4c4;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.ongletActif {
+  color: #0795e5;
+  border-bottom-color: #0795e5;
+}
+
+.ongletActif span {
+  color: #0795e5;
+}
+
+/* Candidats */
+
+.enteteCandidats {
+  display: none;
+}
+
+.grilleCandidats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.carteCandidat {
+  background: white;
+  border-radius: 13px;
+  padding: 19px;
+  min-width: 0;
+}
+
+.enteteCarte {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.profil {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  min-width: 0;
+}
+
+.avatar {
+  width: 61px;
+  height: 61px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.rose {
+  background: linear-gradient(135deg, #dca4a3, #65404d);
+}
+
+.bleu {
+  background: linear-gradient(135deg, #a9c7d5, #344f68);
+}
+
+.violet {
+  background: linear-gradient(135deg, #9c84bd, #41345c);
+}
+
+.vert {
+  background: linear-gradient(135deg, #b1d7c7, #397b68);
+}
+
+.sombre {
+  background: linear-gradient(135deg, #354b5c, #111c2a);
+}
+
+.orange {
+  background: linear-gradient(135deg, #d6ad8c, #714c3a);
+}
+
+.identite {
+  min-width: 0;
+}
+
+.identite h3 {
+  font-size: 12px;
+  margin: 0 0 8px;
+  font-weight: 750;
+}
+
+.identite > p {
+  font-size: 10px;
+  margin: 0 0 8px;
+  color: #45445b;
+  white-space: nowrap;
+}
+
+.note {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+}
+
+.note > span {
+  color: #ffb900;
+  font-size: 15px;
+}
+
+.note strong {
+  background: #f7f3e7;
+  border-radius: 10px;
+  padding: 2px 6px;
+}
+
+.note small {
+  color: #888;
+  font-size: 10px;
+}
+
+.score {
+  width: 21px;
+  height: 21px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 8px;
+  font-weight: 700;
+  background: #f4f4f4;
+}
+
+.scoreEleve {
+  border: 2px solid #0bb52c;
+}
+
+.scoreMoyen {
+  border: 2px solid #ffb900;
+}
+
+.scoreFaible {
+  border: 2px solid #ff4545;
+}
+
+.descriptionCandidat {
+  margin: 14px 0;
+  padding-left: 74px;
+  font-size: 11px;
+  line-height: 1.55;
+  color: #888;
+}
+
+.boutonVoir {
+  width: calc(100% - 74px);
+  margin-left: 74px;
+  height: 33px;
+  background: white;
+  border: 1px solid #0795e5;
+  color: #0795e5;
+  border-radius: 6px;
+  font-size: 11px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.boutonVoir:hover {
+  background: #0795e5;
+  color: white;
+}
+
+.aucunResultat {
+  text-align: center;
+  padding: 30px;
+  color: #888;
+}
+
+/* Adaptation mobile */
+
+@media (max-width: 700px) {
+  .page {
+    padding: 25px 14px 60px;
+  }
+
+  .offre {
+    grid-template-columns: 55px 1fr;
+    padding: 20px 15px;
+  }
+
+  .offreImage {
+    width: 55px;
+    height: 50px;
+  }
+
+  .offreInformations {
+    display: none;
+  }
+
+  .informationsMobiles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 18px;
+  }
+
+  .informationsMobiles > div {
+    display: flex;
+    gap: 7px;
+  }
+
+  .informationsMobiles > div > span {
+    color: #0795e5;
+  }
+
+  .informationsMobiles .vert {
+    color: #08ad28;
+  }
+
+  .options {
+    top: 15px;
+    right: 12px;
+  }
+
+  .onglets {
+    justify-content: flex-start;
+    overflow-x: auto;
+    gap: 20px;
+    margin: 30px 0 20px;
+  }
+
+  .onglet,
+  .ongletActif {
+    font-size: 11px;
+  }
+
+  .grilleCandidats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 400px) {
+  .profil {
+    gap: 9px;
+  }
+
+  .avatar {
+    width: 48px;
+    height: 48px;
+  }
+
+  .descriptionCandidat {
+    padding-left: 57px;
+  }
+
+  .boutonVoir {
+    width: calc(100% - 57px);
+    margin-left: 57px;
+  }
+}
