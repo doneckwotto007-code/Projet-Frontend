@@ -18,7 +18,7 @@ export default function TacheCreeeSuccesPage() {
 
         <div className={styles.actions}>
           <Link
-            href="/creeeT"
+            href="/creer"
             className={`${styles.button} ${styles.primary}`}
           >
             Ajouter une tâche

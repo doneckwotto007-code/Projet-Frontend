@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import type { FormEvent } from "react";
-import ui from "@/components/app/ui.module.css";
+import ui from "@/components/delegueur/ui.module.css";
 import EtapeShell from "@/components/delegueur/EtapeShell";
 import styles from "./page.module.css";
 

@@ -3,7 +3,7 @@ import Link from "next/link";
 import BlocAvis from "@/components/app/BlocAvis";
 import Icone from "@/components/app/Icone";
 import Pastilles from "@/components/app/Pastilles";
-import ui from "@/components/deleguer/ui.module.css";
+import ui from "@/components/delegueur/ui.module.css";
 import styles from "./page.module.css";
 
 const COMPETENCES: string[] = [

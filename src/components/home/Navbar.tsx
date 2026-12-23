@@ -4,7 +4,7 @@ type LienMenu = { label: string; href: string };
 
 const liens: LienMenu[] = [
   { label: "Chercher une tâche", href: "/taches" },
-  { label: "Déléguer une tâche", href: "/deleguer" },
+  { label: "Déléguer une tâche", href: "/delegueur" },
   { label: "Pourquoi TaskD", href: "#pourquoi" },
 ];
 

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import Icone from "@/components/app/Icone";
 import OffreCarte from "@/components/app/OffreCarte";
-import ui from "@/components/deleguer/ui.module.css";
+import ui from "@/components/delegueur/ui.module.css";
 import styles from "./page.module.css";
 
 const FILTRES: string[] = [

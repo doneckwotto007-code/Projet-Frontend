@@ -6,7 +6,7 @@ import { useState } from "react";
 import BlocAvis from "@/components/app/BlocAvis";
 import Icone from "@/components/app/Icone";
 import type { NomIcone } from "@/components/app/Icone";
-import ui from "@/components/deleguer/ui.module.css";
+import ui from "@/components/delegueur/ui.module.css";
 import styles from "./page.module.css";
 
 const SCORE = 65;

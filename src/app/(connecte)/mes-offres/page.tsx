@@ -1,5 +1,6 @@
 import Link from "next/link";
 import styles from "./page.module.css";
+import { SafeImage } from "@/components/ui/SafeImage";
 
 const STATS = [
   { valeur: 45, libelle: "Tâches réalisées", couleur: styles.vert, icone: "✔" },
@@ -65,7 +66,7 @@ export default function PagePostulant() {
       {/* Carte profil */}
       <div className={styles.carteProfil}>
         <div className={styles.haut}>
-          <img
+          <SafeImage
             src="/images/postulant.png"
             alt="HESSANON Jim"
             className={styles.photo}

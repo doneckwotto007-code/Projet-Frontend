@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Icone from "@/components/app/Icone";
-import styles from "AppNavbar.module.css";
+import styles from "./AppNavbar.module.css";
 
 type Variante = "standard" | "tests";
 type Lien = { label: string; href: string };

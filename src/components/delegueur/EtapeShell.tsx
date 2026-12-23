@@ -8,12 +8,12 @@ type Props = {
   children: ReactNode;
 };
 
-export default function EtapeShell({ titre, etape, children }: Props) {
+export default function EtapeShell({ titre, children }: Props) {
   return (
     <section className={styles.conteneur}>
       <h1 className={styles.titre}>{titre}</h1>
       <div className={styles.stepper}>
-        <Stepper etape={etape} />
+        <Stepper />
       </div>
       <div className={styles.contenu}>{children}</div>
     </section>
